@@ -30,7 +30,7 @@ I'm a Senior Software Engineer and  graduate from Amoud University. I hold the M
 * 🤖 **AI Solutions & Automation:** Developing intelligent, AI-powered systems and smart integrations that automate workflows and elevate user experiences.
 * 🧠 **End-to-End Problem Solver:** Turning complex business ideas into reliable, production-ready software systems.
   
-🌐 **Portfolio:** [abdisalam-dev.vercel.app](https://abdisalam-dev.vercel.app)  
+🌐 **Portfolio:** [abdisalam-dev.vercel.app](https://www.abdisalam.me)  
 📫 **Email:** [abdisalammoh8@gmail.com](mailto:abdisalammoh8@gmail.com)
 
 ---
