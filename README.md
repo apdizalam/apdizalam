@@ -23,9 +23,7 @@
 ### 👨‍💻 About Me
 
 
-I'm a Senior Software Engineer and a graduate of **Amoud University**, where I earned my degree in Software Engineering. I also hold the **Meta Full Stack Developer Professional Certificate** 
-
-I enjoy building web applications, turning ideas into practical solutions, and solving real-world problems through code. I'm passionate about technology, always eager to learn new skills, and currently exploring how AI can make software applications smarter and more useful..
+I'm a Senior Software Engineer and a Software Engineering graduate from Amoud University. I hold the Meta Full Stack Developer Professional Certificate and have also completed the Google Cloud Generative AI Leader Professional Certificate, 
 
 * 🌐 **Websites & Web Applications:** Designing and engineering high-performance, responsive websites and full-stack web platforms from the ground up.
 * 📱 **Mobile App Development:** Building seamless, cross-platform mobile applications tailored for real-world usability and speed.
