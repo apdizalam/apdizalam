@@ -33,23 +33,55 @@ I'm a Senior Software Engineer and  graduate from Amoud University. I hold the M
 📫 **Email:** [abdisalammoh8@gmail.com](mailto:abdisalammoh8@gmail.com)
 
 ---
----
 
 ## 🛠️ Tech Stack
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,nodejs,mongodb,supabase,git,github" alt="Tech stack" />
+**Languages**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts,js,dart,html,css" alt="Languages" />
+</p>
+
+**Frontend**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite" alt="Frontend" />
+</p>
+
+**Backend, Realtime & Databases**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,supabase" alt="Backend & Databases" />&nbsp;
+  <a href="https://socket.io" target="_blank">
+    <img src="https://cdn.simpleicons.org/socketdotio/ffffff" width="48" height="48" alt="Socket.io" style="background:#161b22; padding:10px; border-radius:10px;" />
+  </a>
+</p>
+
+**Mobile**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=flutter,react" alt="Mobile" />
+</p>
+
+**Tools**
+<p align="left">
+  <img src="https://img.shields.io/badge/LLM_INTEGRATION-4B32C3?style=for-the-badge" alt="LLM Integration" />
+</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vercel" alt="Tools" />&nbsp;
+  <a href="https://render.com" target="_blank">
+    <img src="https://cdn.simpleicons.org/render/46E3B7" width="48" height="48" alt="Render" style="background:#161b22; padding:10px; border-radius:10px;" />
+  </a>&nbsp;
+  <a href="https://www.namecheap.com" target="_blank">
+    <img src="https://cdn.simpleicons.org/namecheap/DE3723" width="48" height="48" alt="Namecheap" style="background:#161b22; padding:10px; border-radius:10px;" />
+  </a>
+</p>
 
 ---
-
-
 
 <div align="center">
 
 ### 🏆 GitHub Trophies
 
-<img src="https://github-trophies.vercel.app/?username=apdizalam&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=10" alt="GitHub trophies" />
+---
 
-<!-- ###📈 Stats & Top Languages-->
+<img src="https://github-trophies.vercel.app/?username=apdizalam&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=10" alt="GitHub trophies" />
 
 <!-- <img height="180" src="https://github-stats-extended.vercel.app/api?username=apdizalam&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true&show=prs_merged,prs_merged_percentage,reviews" alt="GitHub stats" /> -->
 <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=apdizalam&layout=compact&langs_count=8&theme=github_dark&hide_border=true" alt="Top languages" />
